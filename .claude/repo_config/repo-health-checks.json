@@ -1,0 +1,70 @@
+{
+  "preCheckSkills": [],
+  "postCheckSkills": [],
+  "environmentNotes": "",
+  "checks": [
+    {
+      "name": "server-fmt",
+      "dir": "server",
+      "module": "Rust server: formatting",
+      "command": "cargo fmt --check",
+      "instructions": "Run `cargo fmt` in server/ and re-run the check.",
+      "group": "static",
+      "timeoutSeconds": 60
+    },
+    {
+      "name": "client-lint",
+      "dir": "client",
+      "module": "Web UI: ESLint",
+      "command": "npm run lint",
+      "instructions": "If client/node_modules is missing, run `npm ci` in client/ first. Fix the root cause in the source. Do not add `eslint-disable` just to silence a rule.",
+      "group": "client",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "client-typecheck",
+      "dir": "client",
+      "module": "Web UI: type errors, tests included",
+      "command": "npm run typecheck",
+      "instructions": "If client/node_modules is missing, run `npm ci` in client/ first. Fix the types. Do not use `any` or `@ts-ignore` to hide an error.",
+      "group": "client",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "client-test",
+      "dir": "client",
+      "module": "Web UI: unit and page tests",
+      "command": "npm run test",
+      "instructions": "If client/node_modules is missing, run `npm ci` in client/ first. Fix the root cause of any failure. Do not delete, skip or weaken assertions.",
+      "group": "client",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "client-build",
+      "dir": "client",
+      "module": "Web UI: production build into client/dist. In the `server` group because the server embeds client/dist",
+      "command": "npm run build",
+      "instructions": "If client/node_modules is missing, run `npm ci` in client/ first. Fix the root cause in the source or in vite.config.ts.",
+      "group": "server",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "server-clippy",
+      "dir": "server",
+      "module": "Rust server: type errors and lints, tests included",
+      "command": "cargo clippy --locked --all-targets -- -D warnings",
+      "instructions": "Fix the root cause in the source. Do not add `#[allow]` just to silence a lint. If Cargo.lock is out of date, update it with `cargo check`.",
+      "group": "server",
+      "timeoutSeconds": 600
+    },
+    {
+      "name": "server-test",
+      "dir": "server",
+      "module": "Rust server: unit and integration tests, including installations with the real npm client",
+      "command": "cargo test --locked",
+      "instructions": "Fix the root cause of any failure. Do not delete, skip or weaken assertions. Tests must not use the internet. The `npm::` tests need `npm` in PATH.",
+      "group": "server",
+      "timeoutSeconds": 600
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 884" width="960" height="884" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Статистика за 7 дней">
+<title>Статистика за 7 дней</title>
+<rect x="0.5" y="0.5" width="959" height="883" rx="0" fill="#f9fafb" stroke="#d1d5db"/>
+<rect x="0.5" y="0.5" width="959" height="56" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="35" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">npm Age-Gating Proxy</text>
+<text x="488" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Версии</text>
+<text x="568" y="35" font-size="14" fill="#2563eb" font-weight="600" text-anchor="start">Статистика</text>
+<rect x="568" y="53" width="82" height="3" fill="#2563eb"/>
+<text x="678" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Журнал</text>
+<text x="762" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Настройки</text>
+<text x="928" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="end">Выйти</text>
+<text x="32" y="98" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Статистика</text>
+<rect x="656" y="76" width="80" height="32" rx="0" fill="#eff6ff" stroke="#2563eb"/>
+<text x="696" y="97" font-size="14" fill="#2563eb" font-weight="600" text-anchor="middle">7 дней</text>
+<rect x="736" y="76" width="88" height="32" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="780" y="97" font-size="14" fill="#4b5563" font-weight="400" text-anchor="middle">30 дней</text>
+<rect x="824" y="76" width="104" height="32" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="876" y="97" font-size="14" fill="#4b5563" font-weight="400" text-anchor="middle">Всё время</text>
+<rect x="32" y="128" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="156" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Отдано пакетов</text>
+<text x="52" y="190" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">11 750</text>
+<text x="52" y="212" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">1,9 ГБ</text>
+<rect x="336" y="128" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="356" y="156" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Отдано из кэша</text>
+<text x="356" y="190" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">82 %</text>
+<text x="356" y="212" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">9 635 из 11 750</text>
+<rect x="640" y="128" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="660" y="156" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Скачано из npm</text>
+<text x="660" y="190" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">2 115</text>
+<text x="660" y="212" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">0,4 ГБ</text>
+<rect x="32" y="244" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="272" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Скрыто версий</text>
+<text x="52" y="306" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">46</text>
+<text x="52" y="328" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">в 19 пакетах</text>
+<rect x="336" y="244" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="356" y="272" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Заблокировано скачиваний</text>
+<text x="356" y="306" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">28</text>
+<text x="356" y="328" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">прямые запросы скрытых версий</text>
+<rect x="640" y="244" width="288" height="100" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="660" y="272" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Кэш занят сейчас</text>
+<text x="660" y="306" font-size="26" fill="#1f2937" font-weight="600" text-anchor="start">37,4 ГБ</text>
+<text x="660" y="328" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">из 200 ГБ</text>
+<rect x="750" y="320" width="158" height="8" rx="4" fill="#dbeafe"/>
+<rect x="750" y="320" width="30" height="8" rx="4" fill="#2563eb"/>
+<rect x="32" y="376" width="440" height="232" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="404" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">Отдано пакетов по дням</text>
+<line x1="92" x2="452" y1="570" y2="570" stroke="#e5e7eb"/>
+<text x="84" y="574" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">0</text>
+<line x1="92" x2="452" y1="526.6666666666666" y2="526.6666666666666" stroke="#e5e7eb"/>
+<text x="84" y="530.6666666666666" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">1 000</text>
+<line x1="92" x2="452" y1="483.3333333333333" y2="483.3333333333333" stroke="#e5e7eb"/>
+<text x="84" y="487.3333333333333" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">2 000</text>
+<line x1="92" x2="452" y1="440" y2="440" stroke="#e5e7eb"/>
+<text x="84" y="444" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">3 000</text>
+<path d="M106 570V478.2q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="118" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">17.12</text>
+<path d="M157 570V489.1q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="169" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">18.12</text>
+<path d="M208 570V546.3q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="220" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">19.12</text>
+<path d="M259 570V551.5q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="271" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">20.12</text>
+<path d="M310 570V466.5q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="322" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">21.12</text>
+<text x="322" y="455.5" font-size="12" fill="#1f2937" font-weight="600" text-anchor="middle">2 480</text>
+<path d="M361 570V483.0q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="373" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">22.12</text>
+<path d="M412 570V494.3q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="424" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">23.12</text>
+<rect x="488" y="376" width="440" height="232" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="508" y="404" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">Заблокировано скачиваний по дням</text>
+<line x1="548" x2="908" y1="570" y2="570" stroke="#e5e7eb"/>
+<text x="540" y="574" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">0</text>
+<line x1="548" x2="908" y1="526.6666666666666" y2="526.6666666666666" stroke="#e5e7eb"/>
+<text x="540" y="530.6666666666666" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">4</text>
+<line x1="548" x2="908" y1="483.3333333333333" y2="483.3333333333333" stroke="#e5e7eb"/>
+<text x="540" y="487.3333333333333" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">8</text>
+<line x1="548" x2="908" y1="440" y2="440" stroke="#e5e7eb"/>
+<text x="540" y="444" font-size="12" fill="#4b5563" font-weight="400" text-anchor="end">12</text>
+<path d="M562 570V498.2q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="574" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">17.12</text>
+<path d="M613 570V552.3q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="625" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">18.12</text>
+<path d="M664 570V563.2q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="676" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">19.12</text>
+<text x="727" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">20.12</text>
+<path d="M766 570V476.5q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="778" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">21.12</text>
+<text x="778" y="465.5" font-size="12" fill="#1f2937" font-weight="600" text-anchor="middle">9</text>
+<path d="M817 570V519.8q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="829" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">22.12</text>
+<path d="M868 570V530.7q0 -4 4 -4h16q4 0 4 4V570z" fill="#2563eb"/>
+<text x="880" y="590" font-size="12" fill="#4b5563" font-weight="400" text-anchor="middle">23.12</text>
+<text x="32" y="650" font-size="16" fill="#1f2937" font-weight="600" text-anchor="start">Чаще всего блокировались</text>
+<rect x="32" y="668" width="896" height="184" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="693" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Пакет</text>
+<text x="520" y="693" font-size="13" fill="#4b5563" font-weight="600" text-anchor="end">Скрыто версий</text>
+<text x="908" y="693" font-size="13" fill="#4b5563" font-weight="600" text-anchor="end">Заблокировано скачиваний</text>
+<line x1="32" x2="928" y1="708" y2="708" stroke="#e5e7eb"/>
+<text x="52" y="738" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">example-lib</text>
+<text x="520" y="738" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">2</text>
+<text x="908" y="738" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">12</text>
+<line x1="32" x2="928" y1="756" y2="756" stroke="#e5e7eb"/>
+<text x="52" y="786" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">sample-utils</text>
+<text x="520" y="786" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">1</text>
+<text x="908" y="786" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">9</text>
+<line x1="32" x2="928" y1="804" y2="804" stroke="#e5e7eb"/>
+<text x="52" y="834" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">demo-parser</text>
+<text x="520" y="834" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">1</text>
+<text x="908" y="834" font-size="14" fill="#1f2937" font-weight="400" text-anchor="end">7</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "name": "npm-shield-local",
+  "owner": { "name": "npm-shield" },
+  "plugins": [
+    { "name": "adlc-ns", "source": "./plugins/adlc-ns" }
+  ]
+}

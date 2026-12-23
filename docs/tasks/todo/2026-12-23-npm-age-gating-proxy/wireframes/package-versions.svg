@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Скрытые и одобренные версии">
+<title>Скрытые и одобренные версии</title>
+<rect x="0.5" y="0.5" width="959" height="539" rx="0" fill="#f9fafb" stroke="#d1d5db"/>
+<rect x="0.5" y="0.5" width="959" height="56" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="35" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">npm Age-Gating Proxy</text>
+<text x="488" y="35" font-size="14" fill="#2563eb" font-weight="600" text-anchor="start">Версии</text>
+<rect x="488" y="53" width="52" height="3" fill="#2563eb"/>
+<text x="568" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Статистика</text>
+<text x="678" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Журнал</text>
+<text x="762" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Настройки</text>
+<text x="928" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="end">Выйти</text>
+<text x="32" y="98" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Недавно скрытые версии</text>
+<text x="32" y="122" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Эти версии были скрыты из запросов npm.</text>
+<rect x="32" y="140" width="896" height="184" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="165" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Пакет</text>
+<text x="272" y="165" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Версия</text>
+<text x="392" y="165" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Опубликована</text>
+<text x="532" y="165" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Возраст</text>
+<text x="652" y="165" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Статус</text>
+<line x1="32" x2="928" y1="180" y2="180" stroke="#e5e7eb"/>
+<text x="52" y="210" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">example-lib</text>
+<text x="272" y="210" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">5.2.0</text>
+<text x="392" y="210" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">2026-12-21</text>
+<text x="532" y="210" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">2 дня</text>
+<rect x="652" y="192" width="112" height="24" rx="12" fill="#fef3c7" stroke="none"/>
+<text x="708" y="209" font-size="13" fill="#92400e" font-weight="400" text-anchor="middle">Скрыта</text>
+<rect x="808" y="188" width="100" height="32" rx="6" fill="#2563eb" stroke="#2563eb"/>
+<text x="858" y="209" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Одобрить</text>
+<line x1="32" x2="928" y1="228" y2="228" stroke="#e5e7eb"/>
+<text x="52" y="258" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">example-lib</text>
+<text x="272" y="258" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">5.1.1</text>
+<text x="392" y="258" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">2026-12-15</text>
+<text x="532" y="258" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">8 дней</text>
+<rect x="652" y="240" width="112" height="24" rx="12" fill="#fef3c7" stroke="none"/>
+<text x="708" y="257" font-size="13" fill="#92400e" font-weight="400" text-anchor="middle">Скрыта</text>
+<rect x="808" y="236" width="100" height="32" rx="6" fill="#2563eb" stroke="#2563eb"/>
+<text x="858" y="257" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Одобрить</text>
+<line x1="32" x2="928" y1="276" y2="276" stroke="#e5e7eb"/>
+<text x="52" y="306" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">sample-utils</text>
+<text x="272" y="306" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">2.4.0</text>
+<text x="392" y="306" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">2026-12-18</text>
+<text x="532" y="306" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">5 дней</text>
+<rect x="652" y="288" width="112" height="24" rx="12" fill="#fef3c7" stroke="none"/>
+<text x="708" y="305" font-size="13" fill="#92400e" font-weight="400" text-anchor="middle">Скрыта</text>
+<rect x="808" y="284" width="100" height="32" rx="6" fill="#2563eb" stroke="#2563eb"/>
+<text x="858" y="305" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Одобрить</text>
+<text x="32" y="372" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Одобренные версии</text>
+<text x="32" y="396" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Видны npm. После отзыва к версии снова применяются фильтры.</text>
+<rect x="32" y="418" width="896" height="88" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="443" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Пакет</text>
+<text x="272" y="443" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Версия</text>
+<text x="392" y="443" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Опубликована</text>
+<text x="532" y="443" font-size="13" fill="#4b5563" font-weight="600" text-anchor="start">Возраст</text>
+<line x1="32" x2="928" y1="458" y2="458" stroke="#e5e7eb"/>
+<text x="52" y="488" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">demo-parser</text>
+<text x="272" y="488" font-size="14" fill="#1f2937" font-weight="600" text-anchor="start">1.8.0</text>
+<text x="392" y="488" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">2026-12-16</text>
+<text x="532" y="488" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">7 дней</text>
+<rect x="808" y="466" width="100" height="32" rx="6" fill="#ffffff" stroke="#6b7280"/>
+<text x="858" y="487" font-size="14" fill="#1f2937" font-weight="600" text-anchor="middle">Отозвать</text>
+</svg>

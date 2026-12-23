@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Настройки, фильтр по числу скачиваний выключен">
+<title>Настройки, фильтр по числу скачиваний выключен</title>
+<rect x="0.5" y="0.5" width="959" height="579" rx="0" fill="#f9fafb" stroke="#d1d5db"/>
+<rect x="0.5" y="0.5" width="959" height="56" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="35" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">npm Age-Gating Proxy</text>
+<text x="488" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Версии</text>
+<text x="568" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Статистика</text>
+<text x="678" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">Журнал</text>
+<text x="762" y="35" font-size="14" fill="#2563eb" font-weight="600" text-anchor="start">Настройки</text>
+<rect x="762" y="53" width="78" height="3" fill="#2563eb"/>
+<text x="928" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="end">Выйти</text>
+<text x="32" y="98" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Настройки</text>
+<rect x="32" y="120" width="896" height="376" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="52" y="150" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Минимальный возраст версии (N)</text>
+<rect x="52" y="160" width="160" height="40" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="66" y="185" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">14</text>
+<text x="224" y="185" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">дней</text>
+<text x="52" y="220" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Более новые версии скрыты от npm.</text>
+<line x1="32" x2="928" y1="240" y2="240" stroke="#e5e7eb"/>
+<text x="52" y="270" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Лимит размера кэша</text>
+<rect x="52" y="280" width="160" height="40" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="66" y="305" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">200</text>
+<text x="224" y="305" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">ГБ</text>
+<text x="52" y="340" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">При превышении удаляются записи, которые дольше всего не запрашивались.</text>
+<line x1="32" x2="928" y1="360" y2="360" stroke="#e5e7eb"/>
+<rect x="52" y="380" width="18" height="18" rx="4" fill="#ffffff" stroke="#6b7280"/>
+<text x="82" y="394" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">Скрывать пакеты с малым числом скачиваний</text>
+<text x="52" y="418" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Минимум скачиваний за последнюю неделю (M)</text>
+<rect x="52" y="428" width="160" height="40" rx="6" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="66" y="453" font-size="14" fill="#6b7280" font-weight="400" text-anchor="start">100</text>
+<text x="224" y="453" font-size="14" fill="#6b7280" font-weight="400" text-anchor="start">скачиваний</text>
+<rect x="32" y="516" width="120" height="32" rx="6" fill="#2563eb" stroke="#2563eb"/>
+<text x="92" y="537" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Сохранить</text>
+</svg>

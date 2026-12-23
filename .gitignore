@@ -1,0 +1,6 @@
+tmp/
+target/
+node_modules/
+dist/
+/data/
+/server/data/

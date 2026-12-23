@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Страница входа">
+<title>Страница входа</title>
+<rect x="0.5" y="0.5" width="959" height="479" rx="0" fill="#f9fafb" stroke="#d1d5db"/>
+<rect x="0.5" y="0.5" width="959" height="56" rx="0" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="35" font-size="17" fill="#1f2937" font-weight="600" text-anchor="start">npm Age-Gating Proxy</text>
+<rect x="300" y="120" width="360" height="300" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="324" y="160" font-size="20" fill="#1f2937" font-weight="600" text-anchor="start">Вход</text>
+<text x="324" y="194" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Имя пользователя</text>
+<rect x="324" y="204" width="312" height="40" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="338" y="229" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">admin</text>
+<text x="324" y="272" font-size="13" fill="#4b5563" font-weight="400" text-anchor="start">Пароль</text>
+<rect x="324" y="282" width="312" height="40" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<text x="338" y="307" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">••••••••</text>
+<rect x="324" y="352" width="312" height="32" rx="6" fill="#2563eb" stroke="#2563eb"/>
+<text x="480" y="373" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Войти</text>
+</svg>

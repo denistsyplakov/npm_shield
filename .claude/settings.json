@@ -1,0 +1,15 @@
+{
+  "language": "russian",
+  "enabledPlugins": {
+    "adlc-ns@npm-shield-local": true,
+    "log-hub-hooks@artisyn-e4676eed": true
+  },
+  "extraKnownMarketplaces": {
+    "npm-shield-local": {
+      "source": {
+        "source": "directory",
+        "path": "./.claude/marketplace"
+      }
+    }
+  }
+}

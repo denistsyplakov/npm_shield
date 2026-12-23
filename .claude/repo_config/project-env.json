@@ -1,0 +1,13 @@
+{
+  "appUrl": "http://127.0.0.1:4873/-/ui/",
+  "credentialsNote": "The app is not always running. Start it yourself: `npm run build` in client/, then `cargo run` in server/ with any NPM_SHIELD_USERNAME and NPM_SHIELD_PASSWORD you choose (these are the credentials to sign in with) and NPM_SHIELD_DATA_DIR set to a directory under tmp/. Stop it afterwards.",
+  "tmpDir": "tmp/",
+  "paths": {
+    "tasksRoot": "docs/tasks"
+  },
+  "simpleTrack": {
+    "fileCountWarnThreshold": 20
+  },
+  "granularReview": false,
+  "preImplHealthCheck": false
+}
